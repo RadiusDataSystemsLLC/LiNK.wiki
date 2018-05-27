@@ -5,7 +5,7 @@
 <strong>LiNK</strong> is compositionally designed to facilitate both simple and complex solutions without requiring the overhead of an entire framework. 
 <h2><strong>LiNK</strong> Components</h2>
 <ul>
-<li><strong>LiNK</strong> Core
+<li><a href="https://github.com/RadiusDataSystemsLLC/LiNK/wiki/LiNK-Core"><strong>LiNK</strong> Core</a>
 <ul>
       <li><strong>LiNK</strong> Core contains common tools for everyday and complex tasks generalized to promote reuse and interoperability.</li>
 </ul>
