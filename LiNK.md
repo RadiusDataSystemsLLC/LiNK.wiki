@@ -1,10 +1,9 @@
-<img width="300" alt="LiNK" src="http://radiusdatasystems.com/assets/img/technology/linklogo.png">
-<br/>
+<img width="300" alt="LiNK" src="http://radiusdatasystems.com/assets/img/technology/linklogonopadding.png">
+<h2><strong>LiNK</strong> by Radius Data Systems, LLC</h2>
 <strong>LiNK</strong> is a cross-platform buffet-style technological infrastructure designed for rapid development purposes. 
 <br/><br/>
 <strong>LiNK</strong> is compositionally designed to facilitate both simple and complex solutions without requiring the overhead of an entire framework. 
-<br/><br/>
-<strong>LiNK</strong> Components:
+<h2><strong>LiNK</strong> Components</h2>
 <ul>
 <li><strong>LiNK</strong> Core
 <ul>
@@ -35,5 +34,3 @@
 </ul>
 </li>
 </ul>
-<br/><br/>
-<center><strong>Copyright © 2018 | All Rights Reserved by <a href="http://www.radiusdatasystems.com" target="_blank">Radius Data Systems, LLC</a></strong></center>
