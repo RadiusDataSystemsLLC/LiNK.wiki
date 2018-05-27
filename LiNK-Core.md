@@ -95,3 +95,4 @@
 </li>
 </ul>
 <h3>Utilities Feature Matrix</h3>
+<img src="http://radiusdatasystems.com/assets/img/technology/utilitiesfeaturematrix.png">
