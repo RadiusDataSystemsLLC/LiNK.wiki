@@ -100,6 +100,6 @@
 <h3>Data Feature Matrix</h3>
 <a href="http://radiusdatasystems.com/assets/img/technology/datafeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/datafeaturematrix.png"></a><br/>
 <i>Click image to Enlarge</i>
-<h3>Misc Feature Matrix</h3>
+<h3>Authentication, Messaging, and Finance Feature Matrix</h3>
 <a href="http://radiusdatasystems.com/assets/img/technology/miscfeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/miscfeaturematrix.png"></a><br/>
 <i>Click image to Enlarge</i>
