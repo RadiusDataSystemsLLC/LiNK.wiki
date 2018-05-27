@@ -96,7 +96,10 @@
 </ul>
 <h3>Utilities Feature Matrix</h3>
 <a href="http://radiusdatasystems.com/assets/img/technology/utilitiesfeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/utilitiesfeaturematrix.png"></a><br/>
-<i>Click to Enlarge</i>
+<i>Click image to Enlarge</i>
 <h3>Data Feature Matrix</h3>
 <a href="http://radiusdatasystems.com/assets/img/technology/datafeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/datafeaturematrix.png"></a><br/>
-<i>Click to Enlarge</i>
+<i>Click image to Enlarge</i>
+<h3>Misc Feature Matrix</h3>
+<a href="http://radiusdatasystems.com/assets/img/technology/miscfeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/miscfeaturematrix.png"></a><br/>
+<i>Click image to Enlarge</i>
