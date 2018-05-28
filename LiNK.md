@@ -12,8 +12,8 @@
 </li>
 <li><strong>LiNK</strong> Distributed Network
 <ul>
-      <li><strong>LiNK</strong> Simple Services is a micro-service infrastructure. It consists of simple service bus and host controllers designed with modularity in mind to support all levels of customization.</li>
-	  <li>Utilizes a node announcement pattern for node communication, diagnostics, and simplification regarding watch dog, preventative, or diagnostic-reactive processes.</li>
+      <li><strong>LiNK</strong> Distributed Network is a complete distributed processing infrastructure. It consists of a primary controller and node network. It’s highly modular to support all levels of customization. </li>
+	  <li>Utilizes a node announcement pattern for node communication, diagnostics, and simplification regarding triage (self-healing), preventative, or diagnostic-reactive processes.</li>
 </ul>
 </li>
 <li><strong>LiNK</strong> Simple Services
