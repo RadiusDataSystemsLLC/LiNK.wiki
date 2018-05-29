@@ -1,8 +1,8 @@
 <img width="300" alt="LiNK" src="http://radiusdatasystems.com/assets/img/technology/linksimpleservicesnopadding.png">
 <h2><strong>LiNK Simple Services</strong> by Radius Data Systems, LLC</h2>
-<strong>LiNK</strong> Simple Services is a micro-service infrastructure. It consists of simple service bus and host controllers designed with modularity in mind to support all levels of customization.
+<strong>LiNK</strong> Simple Services is easy to use service-based infrastructure. It consists of simple web and service host controllers designed with modularity in mind to support all levels of customization.
 <br/><br/>
-<strong>LiNK</strong> Simple Services also consists of processing modules designed for various enterprise purposes such as integration services and targeted functionality. This includes Natural Language Processing, Image Analytics, Chat bots, and other AI processes. 
+<strong>LiNK</strong> Simple Services also consists of processing modules designed for various enterprise purposes such as integration services and targeted functionality.
 <h2>Design Considerations</h2>
 <strong>LiNK</strong> Simple Services was designed with the following considerations:
 <br/><br/>
@@ -44,7 +44,7 @@
 </li>
 <li><strong>No UI required</strong>
 <ul>
-      <li>While there is a UI framework (<strong>LiNK</strong> UI) that may have some cooresponding modules for ease-of-use <strong>LiNK</strong> Simple Services doesn’t require a UI to operate. How you use it, is up to you.</li>
+      <li>While there is a UI framework (<strong>LiNK</strong> UI) that may have some cooresponding modules for ease-of-use, <strong>LiNK</strong> Simple Services doesn’t require a UI to operate. How you use it, is up to you.</li>
 </ul>
 </li>
 </ul>
@@ -54,7 +54,7 @@
 <ul>
 <li><strong>Web Service Host Container</strong>
 <ul>
-      <li>Tired of stringing up a web service every time you want to create one? So were we. <strong>LiNK</strong> Simple Services's Web Service Host Containers can be configured to support both RESTFul and SOAP oriented services. XML messaging, JSON messaging, connection and message encryption, and Token-based Authentication fully supported - Leaving one to focus on what truly matters, the service logic.</li>
+      <li>Tired of stringing up a web service every time you want to create one? So were we. <strong>LiNK</strong> Simple Services's Web Service Host Containers can be configured to support both REST and SOAP oriented services. XML messaging, JSON messaging, connection and message encryption, and Token-based Authentication are fully supported - leaving one to focus on what truly matters, the service logic.</li>
       <li>All one has to do is create a module that implements the Web Service Host Container interface, generate a verification signature from the assembly post-compile, and deploy it with the Web Service Host Container itself -> the rest is handled automatically.</li>
       <li>A single Web Service Host Container can support any number of web service modules but can also be set up in a singleton/grouped for federation, horizontal scaling, and logical separation purposes.</li>
 </ul>
@@ -75,8 +75,6 @@
 <h2>Available Modules</h2>
 <strong>LiNK</strong> Simple Services has several service modules that exist today and are in operation. They are used in the LiNK Distributed Network and other projects.
 <br/><br/>
-They are pictured below:
-<br/><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/availableservicemodules.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/availableservicemodules.png"></a><br/>
 <i>Click image to Enlarge</i>
 <h2>Configuration Examples</h2>
@@ -87,6 +85,6 @@ They are pictured below:
 <a href="http://radiusdatasystems.com/assets/img/technology/simpleservicehostexample.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/simpleservicehostexample.png"></a><br/>
 <i>Click image to Enlarge</i>
 <h3>System Design Example (Buy, Sell, Exchange, and Risk Assessment concerning digital assets)</h3>
-<strong><i>This is an example and not expected to be a functional design.</i></strong> <br/><br/>Architecture is overblown to illistrate the configuration possibility and not meant as a workable solution.
-<a href="http://radiusdatasystems.com/assets/img/technology/simplesystemdesignexample.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/simplesystemdesignexample.png"></a><br/>
+<strong><i>This is an example and not expected to be a functional design. Architecture is overblown to illustrate the configuration possibility and not meant as a workable solution.
+</i></strong> <br/><br/><a href="http://radiusdatasystems.com/assets/img/technology/simplesystemdesignexample.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/simplesystemdesignexample.png"></a><br/>
 <i>Click image to Enlarge</i>
