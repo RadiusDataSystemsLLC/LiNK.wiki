@@ -10,7 +10,7 @@
       <li><strong>LiNK</strong> Core contains common tools for everyday and complex tasks generalized to promote reuse and interoperability.</li>
 </ul>
 </li>
-<li><strong>LiNK</strong> Simple Services
+<li><a href="https://github.com/RadiusDataSystemsLLC/LiNK/wiki/LiNK-Simple-Services"><strong>LiNK</strong> Simple Services</a>
 <ul>
       <li><strong>LiNK</strong> Simple Services is a micro-service infrastructure. It consists of simple service bus and host controllers designed with modularity in mind to support all levels of customization.</li>
 	  <li><strong>LiNK</strong> Simple Services also consists of processing modules designed for various enterprise purposes such as integration services and targeted functionality. This includes Natural Language Processing, Image Analytics, Chat bots, and other AI processes.</li>
