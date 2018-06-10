@@ -1,7 +1,6 @@
 <img width="300" alt="LiNK Distributed Network" src="http://radiusdatasystems.com/assets/img/technology/linkdistributednetworknopadding.png">
 <h2><strong>LiNK Distributed Network</strong> by Radius Data Systems, LLC</h2>
 The <strong>LiNK</strong> Distributed Network was designed for large scale data processing, AI, and analytics. It's a complete data document and metadata-driven distributed processing infrastructure. It's highly modular to support all levels of customization.
-<br/><br/>
 <h2>Design Considerations</h2>
 The <strong>LiNK</strong> Distributed Network was built on top of <strong>LiNK</strong> Core and <strong>LiNK</strong> Simple Services, as such it shares many of the design considerations with those portions of the <strong>LiNK</strong> infrastructure.
 <br/><br/>
@@ -67,14 +66,11 @@ The <strong>LiNK</strong> Distributed Network was designed with the following co
 </ul>
 </li>
 </ul>
-<h2>Features</h2>
-The following are features of the <strong>LiNK</strong> Distributed Network:
-<h3>Data Profiles</h3>
+<h2>Data Profiles</h2>
 A data profile is a data document (XML or JSON) that provides a complete set of operational instructions to the <strong>LiNK</strong> Distributed Network. A data profile is responsible for instructing the system on how exactly the end user or process wants the system to operate and where to deliver the resulting dataset.
 <br/><br/>
 Each portion of the data profile corresponds to a portion of the <strong>LiNK</strong> Distributed Network operational workflow to which those instructions are utilized. See LL for more information on the operational workflow.
-<br/><br/>
-<h3>Operational Workflow</h3>
+<h2>Operational Workflow</h2>
 The <strong>LiNK</strong> Distributed Network utilizes a workflow that is split into five operational steps:
 <ul>
 <li><strong>Data Acquisition</strong></li>
@@ -83,32 +79,28 @@ The <strong>LiNK</strong> Distributed Network utilizes a workflow that is split 
 <li><strong>Data Processing</strong></li>
 <li><strong>Data Delivery</strong></li>
 </ul>
-<br/><br/>
-Each operational step of the workflow preforms the following operations:
+<br/>
+<strong>Each operational step of the workflow preforms the following operations:</strong>
 <ul>
 <li>During each stage of the workflow, the parameters for that stage that were defined in the provided data profile will be parsed and executed.</li>
 <li>These "parameters" are executed via passing them to an operational module and executing thereof or by utilizing them in a core operation. See LL for more information on core operational functionality. See LL for more information on what operational modules are currently available.</li>
 <li>The workflow step's functionality of the platform can be extended at any time. All one has to do is create an operational module that implements the step's module interface, generate a verification signature from the assembly post-compile, register it with the network, and transmit it alongside the data profile and associated payload -> the rest is handled automatically.</li>
-<li><strong>Data Processing</strong></li>
-<li><strong>Data Delivery</strong></li>
-</ul>
+</ul><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdataprofilesteps.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdataprofilesteps.png"></a><br/>
-<i>Click image to Enlarge</i>
+<i>Click image to Enlarge</i><br/><br/>
 The Data Acquisition and Delivery stages are a bit different with regards to concurrency. Data can be acquired from or delivered to multiple sources in their respective steps concurrently or in an ordinal fashion when data profiles are chained together. See LL for more information on data profile chaining.
 <br/><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdatadeliveryconcurrent.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdatadeliveryconcurrent.png"></a><br/>
 <i>Click image to Enlarge</i>
-<br/><br/>
-<h3>Core Operations</h3>
+<h2>Core Operations</h2>
 "Core operations" refers to functionality that is built natively into the <strong>LiNK</strong> infrastructure (<strong>LiNK</strong> Core specifically) and therefore doesn't require any additional investments in time or resources (no need to create an operational module) to utilize. Those features are available right-out-of-the-box.
 <br/><br/>
 <strong>Core Operations Feature Matrix:</strong><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/distributednetworkcorefeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/distributednetworkcorefeaturematrix.png"></a><br/>
 <i>Click image to Enlarge</i>
-<br/><br/>
-<h3>Data Profile Chaining</h3>
+<h2>Data Profile Chaining</h2>
 All data profiles support "chaining". "Data Profile Chaining" is the ability to embed multiple child data profiles within a parent profile. When this happens, during execution, the data profiles are executed in an ordinal fashion, starting with the parent and then moving onto the first child. Once that first child profile is executed, the system moves onto the next child in line and so on. 
-<br/><br/>
+<br/>
 At each data delivery step of the parent and each child profile, they can be configured independently to deliver the resulting data to a provided destination or to pass it onto the next profile in line. If the user wishes to, these profiles can also be configured to pass the data to the next profile in line AND to a provided destination concurrently at each delivery step as both delivery and acquisition support concurrent destinations and sources.
 <br/><br/>
 This chaining ability is incredibly useful and can be a very powerful tool to streamline or simplify operations.
