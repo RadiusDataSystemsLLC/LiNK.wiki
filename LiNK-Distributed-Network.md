@@ -105,6 +105,26 @@ At each data delivery step of the parent and each child profile, they can be con
 <br/><br/>
 This chaining ability is incredibly useful and can be a very powerful tool to streamline or simplify operations.
 <br/><br/>
-It is because of the flexibility and numerous utilization options available that we decided to illustrate an example of how the LiNK Distributed Network and it's data profiles can be used to power an intelligent application. 
+It is because of the flexibility and numerous utilization options available that we decided to illustrate an example of how the <strong>LiNK</strong> Distributed Network and it's data profiles can be used to power an intelligent application. 
 <br/><br/>
-The below is a fictional product but a good example on how the LiNK Distributed Network and data profiles can function, especially when data profiles are chained together:
+The below is a fictional product but a good example on how the <strong>LiNK</strong> Distributed Network and data profiles can function, especially when data profiles are chained together:
+<br/><br/>
+<h3>Problem</h3>
+The user often listens to podcasts and video streams relating to the financial industry and what laws and regulations may be upcoming. Often while listening, they determine if the subject matter provides any meaningful or new information and spends time searching for and researching topics or other information discussed. This may involve searching for other media or analysis on topics mentioned, referenced documents, or additional content from social media. 
+<br/><br/>
+This process is seen as valuable to stay "in the know" and for professional purposes but can be very time-consuming and is left mainly up to their search skills and their known sources of information.
+<br/><br/>
+<h3>Proposed Improvement</h3>
+An application that takes a list of video streams and podcasts from popular sites or hosting services, transcribes them, automatically identifies tags that could be indexed based on recognized topics and entities, and finally compiles available references and additional media for review and research purposes. 
+<br/><br/>
+The application would then allow users to search for topics to which they are interested in, and once a podcast or video stream was selected, displays it along with all associated material.
+<br/><br/>
+This improvement would allow for a more topic-targeted search and increase availability to more information while saving time and effort. 
+<br/><br/>
+<h3>Data Profile Implementation Example</h3>
+We could have easily set up a third data profile in this chaining and operational example that would first crawl the internet and identify podcasts and video streams for processing. However, for the sake of ease of illustration, we only illustrate two chained data profiles and the subsequent operations. We also assume that a video stream or audio file (acquisition location and method specified in data profile or physical file provided alongside data profile) would have been identified prior to execution.
+<br/><br/>
+In the below example, we have two data profiles which are chained together. The first (or "parent data profile") will take the audio provided or extract the audio from the steam, it will then transcribe the audio, identify key terms and subjects, and pass all resulting information to the second (or "child data profile"). The second data profile would then take the information provided and crawl the internet to locate, verify, and collate those findings to create a complete dataset. That dataset would then be delivered to a data warehouse or otherwise data storage mechanism for the application to ingest and be emailed as a data briefing to those individuals if configured to do so.
+<br/><br/>
+<a href="http://radiusdatasystems.com/assets/img/technology/dataprofileimplementationexample.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/dataprofileimplementationexample.png"></a><br/>
+<i>Click image to Enlarge</i>
