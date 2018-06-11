@@ -98,6 +98,15 @@ The Data Acquisition and Delivery stages are a bit different with regards to con
 <strong>Core Operations Feature Matrix:</strong><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/distributednetworkcorefeaturematrix.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/distributednetworkcorefeaturematrix.png"></a><br/>
 <i>Click image to Enlarge</i>
+<h2>Operational Modules</h2>
+"Operational Modules" are modules that are created for the purpose of extending the functionality of the <strong>LiNK</strong> Distributed Network. These operational modules are segregated by the workflow operational steps to which they were designed to enhance or extend.
+<br/><br/>
+These operational modules are usually for specific extensions to a workflow operational step to accommodate complex, industry or business specific, and uncommon operations. These modules range from Artificial Intelligence-driven analysis to domain or industry-specific integrations or otherwise operations.
+<br/><br/>
+The <strong>LiNK</strong> Distributed System was designed by Radius Data Systems to help accommodate and provide an easy-to-use and manage infrastructure to power our intelligent products and solutions. As such, we've created the following operational modules which are not only available for utilization but serve as an example of the modularity and flexibility of the platform itself:
+<br/><br/>
+<a href="http://radiusdatasystems.com/assets/img/technology/distributednetworkacquisitonmodules.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/distributednetworkacquisitonmodules.png"></a><br/>
+<i>Click image to Enlarge</i>
 <h2>Data Profile Chaining</h2>
 All data profiles support "chaining". "Data Profile Chaining" is the ability to embed multiple child data profiles within a parent profile. When this happens, during execution, the data profiles are executed in an ordinal fashion, starting with the parent and then moving onto the first child. Once that first child profile is executed, the system moves onto the next child in line and so on. 
 <br/>
@@ -109,22 +118,29 @@ It is because of the flexibility and numerous utilization options available that
 <br/><br/>
 The below is a fictional product but a good example on how the <strong>LiNK</strong> Distributed Network and data profiles can function, especially when data profiles are chained together:
 <br/><br/>
-<h3>Problem</h3>
+<h3>Problem <i>(Data Profile Example)</i></h3>
 The user often listens to podcasts and video streams relating to the financial industry and what laws and regulations may be upcoming. Often while listening, they determine if the subject matter provides any meaningful or new information and spends time searching for and researching topics or other information discussed. This may involve searching for other media or analysis on topics mentioned, referenced documents, or additional content from social media. 
 <br/><br/>
 This process is seen as valuable to stay "in the know" and for professional purposes but can be very time-consuming and is left mainly up to their search skills and their known sources of information.
 <br/><br/>
-<h3>Proposed Improvement</h3>
+<h3>Proposed Improvement <i>(Data Profile Example)</i></h3>
 An application that takes a list of video streams and podcasts from popular sites or hosting services, transcribes them, automatically identifies tags that could be indexed based on recognized topics and entities, and finally compiles available references and additional media for review and research purposes. 
 <br/><br/>
 The application would then allow users to search for topics to which they are interested in, and once a podcast or video stream was selected, displays it along with all associated material.
 <br/><br/>
 This improvement would allow for a more topic-targeted search and increase availability to more information while saving time and effort. 
 <br/><br/>
-<h3>Data Profile Implementation Example</h3>
+<h3>Data Profile Implementation Example <i>(Data Profile Example)</i></h3>
 We could have easily set up a third data profile in this chaining and operational example that would first crawl the internet and identify podcasts and video streams for processing. However, for the sake of ease of illustration, we only illustrate two chained data profiles and the subsequent operations. We also assume that a video stream or audio file (acquisition location and method specified in data profile or physical file provided alongside data profile) would have been identified prior to execution.
 <br/><br/>
 In the below example, we have two data profiles which are chained together. The first (or "parent data profile") will take the audio provided or extract the audio from the steam, it will then transcribe the audio, identify key terms and subjects, and pass all resulting information to the second (or "child data profile"). The second data profile would then take the information provided and crawl the internet to locate, verify, and collate those findings to create a complete dataset. That dataset would then be delivered to a data warehouse or otherwise data storage mechanism for the application to ingest and be emailed as a data briefing to those individuals if configured to do so.
 <br/><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/dataprofileimplementationexample.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/dataprofileimplementationexample.png"></a><br/>
+<i>Click image to Enlarge</i>
+<h2>Built on LiNK Simple Services</h2>
+The <strong>LiNK</strong> Distributed Network is built upon <strong>LiNK</strong> Simple Services. <strong>LiNK</strong> Simple services allows the <strong>LiNK</strong> Distributed Network to be deployed and configured in a wide range of supporting architectures to best fit the requirements and scalability of the targeted solution or system.
+<br/><br/>
+Below is one such configuration and illustrates the role of <strong>LiNK</strong> Simple Services within the <strong>LiNK</strong> Distributed Network:
+<br/><br/>
+<a href="http://radiusdatasystems.com/assets/img/technology/distributednetworkarchitectureexample.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/distributednetworkarchitectureexample.png"></a><br/>
 <i>Click image to Enlarge</i>
