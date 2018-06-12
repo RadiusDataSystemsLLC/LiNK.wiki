@@ -1,6 +1,6 @@
 <img width="300" alt="LiNK UI" src="http://radiusdatasystems.com/assets/img/technology/linkuinopadding.png">
 <h2><strong>LiNK UI</strong> by Radius Data Systems, LLC</h2>
-<strong>LiNK</strong> UI is an easy-to-use JavaScript UI framework and toolset designed with the most lightweight and latest JavaScript resources and abstract them to a level that is both easy to work with while continuing the modularity and buffet-style choice that the <strong>LiNK</strong> infrastructure was designed for.
+<strong>LiNK</strong> UI is an easy-to-use JavaScript UI framework and toolset designed with the most lightweight and latest JavaScript resources in the market today. LiNK UI abstracts those JavaScript resources to a level that is both easy to work with while continuing the modularity and buffet-style choice that the <strong>LiNK</strong> infrastructure was designed with.
 <br/><br/>
 <strong>LiNK</strong> UI is one of the newer portions of the LiNK Infrastructure.
 <h2>Design Considerations</h2>
