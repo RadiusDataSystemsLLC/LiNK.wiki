@@ -4,7 +4,7 @@ The <strong>LiNK</strong> Distributed Network was designed for large scale data 
 <h2>Design Considerations</h2>
 The <strong>LiNK</strong> Distributed Network was built on top of <strong>LiNK</strong> Core and <strong>LiNK</strong> Simple Services, as such it shares many of the design considerations with those portions of the <strong>LiNK</strong> infrastructure.
 <br/><br/>
-<a href="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemlayers.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemlayers.png"></a><br/>
+<a href="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemlayers.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemlayers.png?v=1"></a><br/>
 <i>Click image to Enlarge</i>
 <br/><br/>
 The <strong>LiNK</strong> Distributed Network was designed with the following considerations:
