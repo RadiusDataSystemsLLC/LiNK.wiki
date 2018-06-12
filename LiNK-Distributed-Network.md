@@ -69,7 +69,7 @@ The <strong>LiNK</strong> Distributed Network was designed with the following co
 <h2>Data Profiles</h2>
 A data profile is a data document (XML or JSON) that provides a complete set of operational instructions to the <strong>LiNK</strong> Distributed Network. A data profile is responsible for instructing the system on how exactly the end user or process wants the system to operate and where to deliver the resulting dataset.
 <br/><br/>
-Each portion of the data profile corresponds to a portion of the <strong>LiNK</strong> Distributed Network operational workflow to which those instructions are utilized. See LL for more information on the operational workflow.
+Each portion of the data profile corresponds to a portion of the <strong>LiNK</strong> Distributed Network operational workflow to which those instructions are utilized. See <a href="#operational-workflow">Operational Workflow</a> for more information on the operational workflow.
 <h2>Operational Workflow</h2>
 The <strong>LiNK</strong> Distributed Network utilizes a workflow that is split into five operational steps:
 <ul>
@@ -83,12 +83,12 @@ The <strong>LiNK</strong> Distributed Network utilizes a workflow that is split 
 <strong>Each operational step of the workflow preforms the following operations:</strong>
 <ul>
 <li>During each stage of the workflow, the parameters for that stage that were defined in the provided data profile will be parsed and executed.</li>
-<li>These "parameters" are executed via passing them to an operational module and executing thereof or by utilizing them in a core operation. See LL for more information on core operational functionality. See LL for more information on what operational modules are currently available.</li>
+<li>These "parameters" are executed via passing them to an operational module and executing thereof or by utilizing them in a core operation. See <a href="#core-operations">Core Operations</a> for more information on core operational functionality. See <a href="#operational-modules">Operational Modules</a> for more information on what operational modules are currently available.</li>
 <li>The workflow step's functionality of the platform can be extended at any time. All one has to do is create an operational module that implements the step's module interface, generate a verification signature from the assembly post-compile, register it with the network, and transmit it alongside the data profile and associated payload -> the rest is handled automatically.</li>
 </ul><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdataprofilesteps.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdataprofilesteps.png"></a><br/>
 <i>Click image to Enlarge</i><br/><br/>
-The Data Acquisition and Delivery stages are a bit different with regards to concurrency. Data can be acquired from or delivered to multiple sources in their respective steps concurrently or in an ordinal fashion when data profiles are chained together. See LL for more information on data profile chaining.
+The Data Acquisition and Delivery stages are a bit different with regards to concurrency. Data can be acquired from or delivered to multiple sources in their respective steps concurrently or in an ordinal fashion when data profiles are chained together. See <a href="#data-profile-chaining">Data Profile Chaining</a> for more information on data profile chaining.
 <br/><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdatadeliveryconcurrent.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/linkdistributedsystemdatadeliveryconcurrent.png"></a><br/>
 <i>Click image to Enlarge</i>
