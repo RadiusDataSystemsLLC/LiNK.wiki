@@ -53,7 +53,7 @@ Block<strong>LiNK</strong> was designed with the following considerations:
 </li>
 </ul>
 <h2>BlockLiNK Non-Immutable, Versioned, Contracts</h2>
-Block<strong>LiNK</strong> provides what we call “Non-Immutable, versioned, Contracts”. These contracts are designed in a platform-specific extended version of JavaScript that allows for the development of processes that can be executed Just-in-time (JIT).
+Block<strong>LiNK</strong> provides what we call “Non-Immutable, Versioned, Contracts”. These contracts are designed in a platform-specific extended version of JavaScript that allows for the development of processes that can be executed Just-in-time (JIT).
 <br/><br/>
 These contracts are stored, signed, and versioned as to provide an auditing trail and a layer of security given the JIT nature of operations. These contracts are targeted to private and permissioned blockchain implementations but aren’t restricted to these uses as they could be applicable for use with the public networks as well.
 <br/><br/>
