@@ -47,7 +47,7 @@
 </ul>
 </li>
 </ul>
-<h2>Feature Matrix</h2>
+<h2>Features/h2>
 <strong>LiNK</strong> Core is split up into several portions. These portions are the following:
 <br/><br/>
 <ul>
