@@ -1,8 +1,6 @@
 <img width="300" alt="LiNK" src="http://radiusdatasystems.com/assets/img/technology/linkcorenopadding.png">
 <h2><strong>LiNK Core</strong> by Radius Data Systems, LLC</h2>
 <strong>LiNK</strong> Core contains common tools for everyday and complex tasks generalized to promote reuse and interoperability.
-<br/><br/>
-<strong>LiNK</strong> is compositionally designed to facilitate both simple and complex solutions without requiring the overhead of an entire framework. 
 <h2>Design Considerations</h2>
 <strong>LiNK</strong> Core was designed with the following considerations:
 <br/><br/>
