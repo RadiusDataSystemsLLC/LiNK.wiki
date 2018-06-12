@@ -12,25 +12,24 @@
 </li>
 <li><a href="https://github.com/RadiusDataSystemsLLC/LiNK/wiki/LiNK-Simple-Services"><strong>LiNK</strong> Simple Services</a>
 <ul>
-      <li><strong>LiNK</strong> Simple Services is a service-based infrastructure. It consists of simple service bus and host controllers designed with modularity in mind to support all levels of customization.</li>
+      <li><strong>LiNK</strong> Simple Services is a easy-to-use service-based infrastructure. It consists of simple web and service host controllers designed with modularity in mind to support all levels of customization.</li>
 	  <li><strong>LiNK</strong> Simple Services also consists of processing modules designed for various enterprise purposes such as integration services and targeted functionality.</li>
 </ul>
 </li>
-<li><strong>LiNK</strong> Distributed Network
+<li><a href="https://github.com/RadiusDataSystemsLLC/LiNK/wiki/LiNK-Distributed-Network"><strong>LiNK</strong> Distributed Network</a>
 <ul>
-      <li><strong>LiNK</strong> Distributed Network is a complete distributed processing infrastructure. It consists of a primary controller and node network. It’s highly modular to support all levels of customization. </li>
-	  <li>Utilizes a node announcement pattern for node communication, diagnostics, and simplification regarding triage (self-healing), preventative, or diagnostic-reactive processes.</li>
+      <li><strong>LiNK</strong> Distributed Network was designed for large scale data processing, AI, and analytics. It's a complete data document and metadata-driven distributed processing infrastructure. It's highly modular to support all levels of customization.</li>
 </ul>
 </li>
-<li><strong>LiNK</strong> UI
+<li><a href="https://github.com/RadiusDataSystemsLLC/LiNK/wiki/LiNK-UI"><strong>LiNK</strong> UI</a>
 <ul>
-      <li><strong>LiNK</strong> UI is an easy-to-use UI framework that takes the complexity of the latest UI frameworks and abstracts it to a level that is both easy to work with while continuing the modularity and buffet-style choice that the LiNK Infrastructure was designed for.</li>
+      <li><strong>LiNK</strong> UI is an easy-to-use JavaScript UI framework and toolset designed with the most lightweight and latest JavaScript resources in the market today. LiNK UI abstracts those JavaScript resources to a level that is both easy to work with while continuing the modularity and buffet-style choice that the <strong>LiNK</strong> infrastructure was designed with.</li>
 </ul>
 </li>
-<li>Block<strong>LiNK</strong>
+<li><a href="https://github.com/RadiusDataSystemsLLC/LiNK/wiki/BlockLiNK">Block<strong>LiNK</strong></a>
 <ul>
-      <li>Block<strong>LiNK</strong> provides a starting foundation for building blockchain powered solutions. Unlike other blockchain technologies in the field, it's designed with an "integration first" methodology - providing the ability to quickly build upon existing and popular technologies. </li>
-      <li>It supports building solutions on top of <a href="https://stratisplatform.com" target="_blank">Stratis</a>, <a href="https://bitcoin.org" target="_blank">Bitcoin Core</a>, <a href="https://www.jpmorgan.com/global/Quorum" target="_blank">JP Morgan’s Quorum</a>, and <a href="https://www.ethereum.org/" target="_blank">Ethereum</a>. It also supports creating new blockchains or using the existing network and blockchain where applicable for public and private implementations.  </li>
+      <li>Block<strong>LiNK</strong> provides a starting foundation for building blockchain powered solutions. Unlike other blockchain technologies in the field, it's designed with an "integration and utilization first" methodology - providing the ability to quickly build upon existing and popular technologies. </li>
+      <li>It supports building solutions on top of <a href="https://stratisplatform.com" target="_blank">Stratis</a>, <a href="https://bitcoin.org" target="_blank">Bitcoin Core</a>, <a href="https://www.jpmorgan.com/global/Quorum" target="_blank">JP Morgan’s Quorum</a>, and <a href="https://www.ethereum.org/" target="_blank">Ethereum</a> and creating new or using the existing blockchains and networks where applicable for public and private implementations.  </li>
 </ul>
 </li>
 </ul>
