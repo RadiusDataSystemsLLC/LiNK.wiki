@@ -1,4 +1,4 @@
-<img width="300" alt="LiNK" src="http://radiusdatasystems.com/assets/img/technology/linklogonopadding.png">
+<img width="300" height="300" alt="LiNK" src="http://radiusdatasystems.com/assets/img/technology/linklogonopadding.png">
 <h2><strong>LiNK</strong> by Radius Data Systems, LLC</h2>
 <strong>LiNK</strong> is a cross-platform buffet-style technological infrastructure designed for rapid development purposes. 
 <br/><br/>
