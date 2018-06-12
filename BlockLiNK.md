@@ -57,7 +57,7 @@ Block<strong>LiNK</strong> provides what we call “Non-Immutable, Versioned, Co
 <br/><br/>
 These contracts are stored, signed, and versioned as to provide an auditing trail and a layer of security given the JIT nature of operations. These contracts are targeted to private and permissioned blockchain implementations but aren’t restricted to these uses as they could be applicable for use with the public networks as well.
 <br/><br/>
-These contracts support all Block<strong>LiNK</strong> supported Blockchains, even those that do not support any notion of smart contracts.
+These contracts support all Block<strong>LiNK</strong> supported blockchains, even those that do not natively support any notion of smart contracts.
 <h2>Features</h2>
 Block<strong>LiNK</strong> provides the following features:
 <br/><br/>
