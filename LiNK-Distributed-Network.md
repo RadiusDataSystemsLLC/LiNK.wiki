@@ -20,11 +20,6 @@ The <strong>LiNK</strong> Distributed Network was designed with the following co
       <li>The <strong>LiNK</strong> Distributed Network utilizes a node announcement pattern for node communication, diagnostics, and simplification regarding triage (self-healing), preventative, or diagnostic-reactive messaging. This advantage allows for the reduction of network traffic as compared to poll-based systems and operations.</li>
 </ul>
 </li>
-<li><strong>Freedom of Infrastructure</strong>
-<ul>
-      <li>Already using Kubernetes or Docker? Want the application to run on Azure, AWS, or GoogleCloud? Using Apache, Nginx, or IIS as a web server or reverse proxy? No Problem. Infrastructure and Platform-specific APIs aren't used in <strong>LiNK</strong> Simple Services. This allows for a portable system with a freedom of choice without getting locked into a golden cage or tied to a particular platform or infrastructure.</li>
-</ul>
-</li>
 <li><strong>Modularity</strong>
 <ul>
       <li>The <strong>LiNK</strong> Distributed Network was designed with modularity in mind. Most features pertaining to common services, processing algorithms, and networking scenarios are configuration-only. All custom processes and logic are delegated to an interface-defined module implementation.</li>
