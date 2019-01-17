@@ -2,7 +2,7 @@
 <h2><strong>BlockLiNK</strong> by Radius Data Systems, LLC</h2>
 Block<strong>LiNK</strong> provides a starting foundation for building blockchain powered solutions. Unlike other blockchain technologies in the field, it's designed with an "integration and utilization first" methodology - providing the ability to quickly build upon existing and popular technologies.
 <br/><br/>
-It supports building solutions on top of <a href="https://stratisplatform.com" target="_blank">Stratis</a>, <a href="https://bitcoin.org" target="_blank">Bitcoin Core</a>, <a href="https://www.jpmorgan.com/global/Quorum" target="_blank">JP Morgan’s Quorum</a>, and <a href="https://www.ethereum.org/" target="_blank">Ethereum</a> and creating new or using the existing blockchains and networks where applicable for public and private implementations.
+It supports building solutions on top of over 20 different blockchain technologies, creating new or using the existing blockchains and networks where applicable for public and private implementations.
 <br/><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/blocklinksupported.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/blocklinksupported.png?v=1"></a><br/>
 <i>Click image to Enlarge</i>
