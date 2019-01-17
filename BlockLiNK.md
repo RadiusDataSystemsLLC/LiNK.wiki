@@ -3,9 +3,7 @@
 Block<strong>LiNK</strong> provides a starting foundation for building blockchain powered solutions. Unlike other blockchain technologies in the field, it's designed with an "integration and utilization first" methodology - providing the ability to quickly build upon existing and popular technologies.
 <br/><br/>
 It supports building solutions on top of over 20 different blockchain technologies, creating new or using the existing blockchains and networks where applicable for public and private implementations.
-<br/><br/>
-<a href="http://radiusdatasystems.com/assets/img/technology/blocklinksupported.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/blocklinksupported.png?v=1"></a><br/>
-<i>Click image to Enlarge</i>
+
 <h2>Design Considerations</h2>
 Block<strong>LiNK</strong> was built on top of <strong>LiNK</strong> Core and <strong>LiNK</strong> Simple Services, as such it shares many of the design considerations with those portions of the <strong>LiNK</strong> infrastructure.
 <br/><br/>
@@ -63,3 +61,27 @@ Block<strong>LiNK</strong> provides the following features:
 <br/><br/>
 <a href="http://radiusdatasystems.com/assets/img/technology/blocklinkfeatures.png" target="_blank"><img src="http://radiusdatasystems.com/assets/img/technology/blocklinkfeatures.png"></a><br/>
 <i>Click image to Enlarge</i>
+<h2>Supported Blockchains</h2>
+<a href="https://bitcoin.org" target="_blank">Bitcoin (BTC)</a><br/>
+<a href="https://bitcoingold.org" target="_blank">Bitcoin Gold (BTG)</a><br/>
+<a href="https://www.bitcoincash.org/" target="_blank">Bitcoin Cash (BCC)</a><br/>
+<a href="https://colossusxt.io/" target="_blank">Colossus (COLX)</a><br/>
+<a href="https://www.dash.org/" target="_blank">Dash (DASH)</a><br/>
+<a href="https://dogecoin.com/" target="_blank">Dogecoin (DOGE)</a><br/>
+<a href="https://dystem.io/" target="_blank">Dystem (DTEM)</a><br/>
+<a href="https://feathercoin.com/" target="_blank">Feathercoin (FTC)</a><br/>
+<a href="https://gincoin.io/" target="_blank">Gincoin (GIN)</a><br/>
+<a href="https://www.gobyte.network/" target="_blank">Gobyte (GBX)</a><br/>
+<a href="https://www.groestlcoin.org/" target="_blank">Groestlcoin (GRS)</a><br/>
+<a href="https://blockstream.com/liquid/" target="_blank">Liquid (LBTC)</a><br/>
+<a href="https://litecoin.org/" target="_blank">Litecoin (LTC)</a><br/>
+<a href="https://mogwaicoin.org/" target="_blank">Mogwai (MOG)</a><br/>
+<a href="https://monacoin.org/" target="_blank">Monacoin (MONA)</a><br/>
+<a href="https://monoeci.io/" target="_blank">Monoeci (XMCC)</a><br/>
+<a href="https://www.polispay.org/" target="_blank">Polis (POLIS)</a><br/>
+<a href="https://ufobject.com/" target="_blank">Uniform Fiscal Object (UFO)</a><br/>
+<a href="https://viacoin.org/" target="_blank">Viacoin (VIA)</a><br/>
+<a href="https://zclassic.org/" target="_blank">ZClassic (ZCL)</a><br/>
+<a href="https://www.jpmorgan.com/country/US/en/Quorum" target="_blank">Quorum</a><br/>
+<a href="https://www.ethereum.org/" target="_blank">Ethereum</a><br/>
+ERC-20 Token Support
