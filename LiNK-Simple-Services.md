@@ -54,7 +54,7 @@
 <ul>
 <li><strong>Web Service Host Container</strong>
 <ul>
-      <li>Tired of stringing up a web service every time you want to create one? So were we. <strong>LiNK</strong> Simple Services's Web Service Host Containers can be configured to support both REST and SOAP oriented services. XML messaging, JSON messaging, connection and message encryption, and Token-based Authentication are fully supported - leaving one to focus on what truly matters, the service logic.</li>
+      <li>Tired of stringing up a web service every time you want to create one? So were we. <strong>LiNK</strong> Simple Services's Web Service Host Containers can be configured to support both REST, SOAP, and GraphQL oriented services. XML messaging, JSON messaging, connection and message encryption, and Token-based Authentication are fully supported - leaving one to focus on what truly matters, the service logic.</li>
       <li>All one has to do is create a module that implements the Web Service Host Container interface, generate a verification signature from the assembly post-compile, and deploy it with the Web Service Host Container itself -> the rest is handled automatically.</li>
       <li>A single Web Service Host Container can support any number of web service modules but can also be set up in a singleton/grouped for federation, horizontal scaling, and logical separation purposes.</li>
 </ul>
